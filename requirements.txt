@@ -1,0 +1,3 @@
+# The core tool uses only the Python standard library.
+# Optional, for LLM insights through the Claude API (menu option 11):
+anthropic

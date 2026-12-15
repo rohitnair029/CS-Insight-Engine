@@ -1,0 +1,74 @@
+CS Insight Engine - interactive mode
+Detected CSV(s):
+   - data\april_2026.csv
+   - data\may_2026.csv
+Enter a path, a wildcard (e.g. data\*.csv), a folder, or several quoted paths. Press Enter to use the detected file(s).
+CSV input: 
+Loaded 69 incidents from 2 file(s): april_2026.csv, may_2026.csv
+All views are split by month - never combined.
+
+------------- CS INSIGHT EXPLORER (per-month, never combined) -------------
+  1  Summary by month
+  2  Root cause (the key signal)
+  3  Priority
+  4  Module
+  5  Market
+  6  Region
+  7  Assignee workload
+  8  Recurring themes (keywords in descriptions)
+  9  Aged > 30 days
+ 10  Repeat / linked tickets
+ 11  Generate Claude insight (needs API key)
+ 12  Volume by month
+ 13  Load different CSV(s)
+ 14  Export metrics to JSON (per month)
+  q  Quit
+  Note: with multiple files, every view is split by month side by side.
+---------------------------------------------------------------------------
+Choose: 
+=== Summary by month ===
+  [april_2026.csv]  38 incidents | resolution avg 16.3d (max 38.5d) | #1 cause: User Education 63.2%
+  [may_2026.csv]  31 incidents | resolution avg 14.5d (max 42.7d) | #1 cause: User Education 38.7%
+
+Choose: 
+=== Root cause - month over month (% of each file's volume) ===
+  Category        april_2026    may_2026
+  (n incidents)           38          31
+  ----------------------------------------
+  User Education       63.2%       38.7%
+  Configuration        13.2%       16.1%
+  Source Data           5.3%       22.6%
+  Enhancement           5.3%       12.9%
+  Auto Resolved         7.9%        6.5%
+  Defect                5.3%        3.2%
+
+  Biggest mover: 'User Education' is down 24.5 pts (april_2026 -> may_2026).
+  -> User Education falling = enablement is working (fewer avoidable tickets).
+
+Choose: 
+=== Assignee workload - month over month (% of each file's volume) ===
+  Category       april_2026    may_2026
+  (n incidents)          38          31
+  ---------------------------------------
+  Jordan Lee          21.1%       38.7%
+  Priya Shah          31.6%       16.1%
+  Sam Ortiz           23.7%       16.1%
+  Mei Chen            18.4%       16.1%
+  Tom Becker           5.3%       12.9%
+
+  Biggest mover: 'Jordan Lee' is up 17.6 pts (april_2026 -> may_2026).
+
+Choose: 
+=== Tickets aged > 30 days (by month) ===
+
+  [april_2026.csv]
+    INC1000565  38.5 days
+    INC1000615  37.2 days
+    INC1000746  35.2 days
+
+  [may_2026.csv]
+    INC1001666  42.7 days
+    INC1001493  32.5 days
+    INC1001705  31.0 days
+
+Choose: Bye!
