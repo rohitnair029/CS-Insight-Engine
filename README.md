@@ -7,6 +7,8 @@
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 ![Data](https://img.shields.io/badge/sample%20data-100%25%20synthetic-orange)
 
+![Demo: the interactive explorer loading two months of incidents and showing the summary, root-cause trend, workload and ageing views](docs/demo.gif)
+
 Support teams sit on months of incident tickets, but the exports are hard to read and
 rarely used to decide anything. This tool reads the CSV export and answers the questions a
 Customer Success Manager actually asks:
@@ -173,8 +175,10 @@ cs-insight-engine/
 │   ├── april_2026.csv           # synthetic sample export
 │   └── may_2026.csv             # synthetic sample export
 ├── scripts/
-│   └── generate_sample_data.py  # rebuilds the synthetic data (seeded, repeatable)
+│   ├── generate_sample_data.py  # rebuilds the synthetic data (seeded, repeatable)
+│   └── make_demo_gif.py         # rebuilds docs/demo.gif from a real run (needs Pillow)
 ├── docs/
+│   ├── demo.gif                 # the animated demo at the top of this page
 │   └── sample_session.txt       # a full example run
 ├── requirements.txt             # optional: anthropic
 └── LICENSE
