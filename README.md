@@ -87,7 +87,7 @@ python analyze.py data --json metrics.json               # every CSV in a folder
 | 8 | Recurring themes (keywords in ticket descriptions) |
 | 9 | Tickets open longer than 30 days |
 | 10 | Repeat tickets that cite an earlier ticket |
-| 11 | LLM-written insight (Claude API, or a paste-ready prompt file without a key) |
+| 11 | LLM-written insight (Claude API, or a paste-ready prompt file without a key). *The API call is built but not yet tested with a live key; the prompt-file fallback works.* |
 | 12 | Volume by month |
 | 13 | Load different CSV files |
 | 14 | Export per-month metrics to JSON |
@@ -156,6 +156,10 @@ Dates use `DD/MM/YYYY HH:MM:SS`. Files with a month name in the filename (`april
 
 ## Optional: LLM insights via the Claude API
 
+> **Status:** everything else in this README is tested and working. This direct API step is
+> built but has not yet been run against a live API key. Without a key, option 11 falls back
+> to writing a paste-ready prompt file; that fallback is tested.
+
 ```bash
 pip install anthropic
 export ANTHROPIC_API_KEY=...        # PowerShell: $env:ANTHROPIC_API_KEY="..."
@@ -186,6 +190,7 @@ cs-insight-engine/
 
 ## Roadmap
 
+- Test the Claude API step (option 11) end to end with a live key
 - HTML or PDF report export for sharing with customers
 - Exact resolution time when a `resolved_at` field is present
 - Charts for the month-over-month views
